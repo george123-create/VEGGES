@@ -1,23 +1,17 @@
-// ======================================
-// VEGGES - ADMIN PRODUCT MANAGEMENT
-// ======================================
-
 
 // =========================
 // API URLs
 // =========================
 
-const API_URL =
-    "https://vegges.onrender.com/api/categories";
-const PRODUCT_API_URL =
-    "https://vegges.onrender.com/api/products";
+const API_URL = "https://vegges.onrender.com/api";
+
 const PRODUCT_API_URL =
     "https://vegges.onrender.com/api/products";
 
 const CATEGORY_API_URL =
     "https://vegges.onrender.com/api/admin/categories";
-    const PRODUCT_API_URL =
-    "https://vegges.onrender.com/api/products";
+
+
 
 
 // =========================

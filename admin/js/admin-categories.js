@@ -7,7 +7,8 @@
 // API URL
 // =========================
 
-    const API_URL = "https://vegges.onrender.com/api";
+const API_URL =
+    "https://vegges.onrender.com/api/categories";
 
 
 // =========================
