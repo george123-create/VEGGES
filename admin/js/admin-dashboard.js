@@ -286,7 +286,7 @@ async function loadDashboardData() {
 
     try {
 
-        const API_URL = "https://vegges.onrender.com/api";
+        const API_URL = "https://vegges.onrender.com/api/admin";
         const response = await fetch(
             `${API_URL}/dashboard`,
             {
