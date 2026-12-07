@@ -7,13 +7,15 @@ const {
     getAllProducts,
     getProductById,
     updateProduct,
-    deleteProduct
+    deleteProduct,
+    uploadProductImage
 } = require("../controllers/productController");
 
 const {
     protect,
     adminOnly
 } = require("../middleware/authMiddleware");
+const upload = require("../middleware/productUpload");
 
 
 // ======================================
@@ -30,7 +32,14 @@ router.get("/:id", getProductById);
 // ======================================
 // ADMIN PRODUCT ROUTES
 // ======================================
-
+// Upload Product Image
+router.post(
+    "/upload",
+    protect,
+    adminOnly,
+    upload.single("image"),
+    uploadProductImage
+);
 // Add product
 router.post(
     "/add",
